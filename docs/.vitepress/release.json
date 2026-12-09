@@ -1,22 +1,22 @@
 {
-  "version": "v1.3.3",
-  "date": "2026-11-22",
+  "version": "v1.3.4",
+  "date": "2026-12-03",
   "module": {
-    "file": "CZero_v1.3.3.zip",
-    "sha256": "ccda90750a5283cf5c20d22bc700b1d49e6a555fd5a30fa5fa3d90a3ad6a393e",
-    "version": "v1.3.3",
-    "date": "2026-11-22"
+    "file": "CZero_v1.3.4.zip",
+    "sha256": "49e8ee1b14c3409e733959648ddfd89afe1bec46f7807f653320128c5124cf10",
+    "version": "v1.3.4",
+    "date": "2026-12-03"
   },
   "app": {
-    "file": "CZeroX_Root_v1.3.3.apk",
-    "sha256": "eb3cb11be6ad792704061816cdac7e720bf5449572a1cf579d20f7235afb66c2",
-    "version": "v1.3.3",
-    "date": "2026-11-22"
+    "file": "CZeroX_Root_v1.3.4.apk",
+    "sha256": "9064d6f6518decc207e39911edf3d874bdc040f6f4feced647c3fb4862d52ce3",
+    "version": "v1.3.4",
+    "date": "2026-12-03"
   },
   "shizuku": {
-    "file": "CZero_Shizuku_v1.3.3.apk",
-    "sha256": "5abfa4b6b4c9311386325e212ffa5c216478b45184850cd6933f8c967e95af4d",
-    "version": "v1.3.3",
-    "date": "2026-11-22"
+    "file": "CZero_Shizuku_v1.3.4.apk",
+    "sha256": "a0b8a4e859163b8f839c1ae97e9e7b08a1a17ff5212a50b80eb4fc8f907097ef",
+    "version": "v1.3.4",
+    "date": "2026-12-03"
   }
 }
