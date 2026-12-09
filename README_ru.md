@@ -14,6 +14,8 @@
   <a href="https://t.me/CZeroRelease"><img src="https://img.shields.io/badge/Telegram-%D0%9A%D0%B0%D0%BD%D0%B0%D0%BB-26A5E4?logo=telegram&logoColor=white" alt="Telegram Channel"></a>
 </p>
 
+<p align="center"><img src="docs/public/logo-h.svg" width="80" alt="H"></p>
+
 <p align="center"><a href="README.md">简体中文</a> · <a href="README_en.md">English</a> · <b>Русский</b></p>
 
 ---
@@ -21,8 +23,6 @@
 CZero — решение для очистки Android: очищает кэш часто используемых приложений, а также выполняет подавление фона, точечное подавление, очистку пустых папок, сортировку файлов, сборку мусора F2FS и fstrim.
 
 Постоянно работающей службы нет — все задачи запускает предельно лёгкий нативный планировщик по `config.json`, а изменения настроек применяются сразу. Повседневное управление выполняется через нативное приложение-компаньон **CZeroX**.
-
-<img src="docs/public/logo-h.svg" align="right" width="96" alt="H">
 
 ## Две версии
 

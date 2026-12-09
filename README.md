@@ -14,6 +14,8 @@
   <a href="https://t.me/CZeroRelease"><img src="https://img.shields.io/badge/Telegram-频道-26A5E4?logo=telegram&logoColor=white" alt="Telegram Channel"></a>
 </p>
 
+<p align="center"><img src="docs/public/logo-h.svg" width="80" alt="H"></p>
+
 <p align="center"><b>简体中文</b> · <a href="README_en.md">English</a> · <a href="README_ru.md">Русский</a></p>
 
 ---
@@ -21,8 +23,6 @@
 CZero 是一套 Android 清理方案，为常见的高频应用提供缓存清理，并涵盖后台压制、精细化压制、空文件夹清理、文件归类、F2FS 垃圾回收与 fstrim 等功能。
 
 没有常驻服务，所有任务由一个极轻量的原生调度进程按 `config.json` 触发，配置修改即时生效。日常操作通过原生配套应用 **CZeroX** 完成。
-
-<img src="docs/public/logo-h.svg" align="right" width="96" alt="H">
 
 ## 两个版本
 

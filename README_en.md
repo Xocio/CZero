@@ -14,6 +14,8 @@
   <a href="https://t.me/CZeroRelease"><img src="https://img.shields.io/badge/Telegram-Channel-26A5E4?logo=telegram&logoColor=white" alt="Telegram Channel"></a>
 </p>
 
+<p align="center"><img src="docs/public/logo-h.svg" width="80" alt="H"></p>
+
 <p align="center"><a href="README.md">简体中文</a> · <b>English</b> · <a href="README_ru.md">Русский</a></p>
 
 ---
@@ -21,8 +23,6 @@
 CZero is an Android cleaning solution that cleans the cache of frequently used apps, and adds background suppression, fine-grained suppression, empty-folder cleanup, file sorting, F2FS garbage collection and fstrim.
 
 There is no resident service — an extremely lightweight native scheduler triggers every task according to `config.json`, and configuration changes take effect immediately. Day-to-day operation goes through the native companion app **CZeroX**.
-
-<img src="docs/public/logo-h.svg" align="right" width="96" alt="H">
 
 ## Two editions
 
