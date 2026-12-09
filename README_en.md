@@ -22,6 +22,8 @@ CZero is an Android cleaning solution that cleans the cache of frequently used a
 
 There is no resident service — an extremely lightweight native scheduler triggers every task according to `config.json`, and configuration changes take effect immediately. Day-to-day operation goes through the native companion app **CZeroX**.
 
+<img src="docs/public/logo-h.svg" align="right" width="96" alt="H">
+
 ## Two editions
 
 | | **Root edition** | **Shizuku edition** |

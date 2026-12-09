@@ -22,6 +22,8 @@ CZero 是一套 Android 清理方案，为常见的高频应用提供缓存清�
 
 没有常驻服务，所有任务由一个极轻量的原生调度进程按 `config.json` 触发，配置修改即时生效。日常操作通过原生配套应用 **CZeroX** 完成。
 
+<img src="docs/public/logo-h.svg" align="right" width="96" alt="H">
+
 ## 两个版本
 
 | | **Root 版** | **Shizuku 版** |
