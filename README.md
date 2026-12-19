@@ -11,7 +11,7 @@
   <a href="https://czeropage.top/"><img src="https://img.shields.io/badge/%E6%96%87%E6%A1%A3-Docs-blue" alt="Docs"></a>
   <img src="https://img.shields.io/badge/ROOT-Magisk%20%7C%20KernelSU%20%7C%20APatch-red" alt="Root">
   <img src="https://img.shields.io/badge/%E5%85%8D%20ROOT-Shizuku-2E7D32" alt="Shizuku">
-  <a href="https://t.me/CZeroRelease"><img src="https://img.shields.io/badge/Telegram-频道-26A5E4?logo=telegram&logoColor=white" alt="Telegram Channel"></a>
+  <a href="https://t.me/NagiSakuChannel"><img src="https://img.shields.io/badge/Telegram-频道-26A5E4?logo=telegram&logoColor=white" alt="Telegram Channel"></a>
 </p>
 
 <p align="center"><img src="docs/public/logo-h.svg" width="80" alt="H"></p>
@@ -36,8 +36,8 @@ CZero 是一套 Android 清理方案，为常见的高频应用提供缓存清�
 
 ## 社区
 
-- **发布频道**：[Release](https://t.me/CZeroRelease) —— 版本更新与公告。
-- **交流群聊**：[Organize](https://t.me/+lwNKCHw_NktjODRh) —— 使用反馈与讨论。
+- **发布频道**：[Release](https://t.me/NagiSakuChannel) —— 版本更新与公告。
+- **交流群聊**：[Organize](https://t.me/NagiSakuChat) —— 使用反馈与讨论。
 
 ## 文档
 
