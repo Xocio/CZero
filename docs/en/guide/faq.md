@@ -77,7 +77,7 @@ Per-app cache cleaning, fine-grained suppression, cleaning trends and daily hist
 
 ## Will reinstalling or updating lose my settings?
 
-No. Choose **inherit** when flashing: existing rules, whitelists and adjusted options are all retained, and options added by the new version are filled in automatically.
+No. The config is **inherited automatically** when flashing: existing rules, whitelists and adjusted options are all retained, and options added by the new version are filled in automatically.
 
 ## Does uninstalling leave files behind?
 
@@ -89,6 +89,6 @@ Enable logging in CZeroX and logs are stored in the module's `log` folder, keepi
 
 ## How do I report an issue?
 
-Please open one on [GitHub Issues](https://github.com/Xocio/CZero/issues), or join the [group chat](https://t.me/+lwNKCHw_NktjODRh).
+Please open one on [GitHub Issues](https://github.com/Xocio/CZero/issues), or join the [group chat](https://t.me/NagiSakuChat).
 
 For detailed descriptions of each feature see [Features](/en/guide/features); for field-by-field configuration see [Configuration](/en/guide/configuration).

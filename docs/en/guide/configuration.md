@@ -217,4 +217,4 @@ A few kinds of data are bulky or differently shaped, so they are kept out of `co
 - The empty-folder sweep scope and its whitelist
 - File-sorting source folders
 
-Choosing to inherit during a reinstall carries all of these over.
+A reinstall inherits all of these automatically.

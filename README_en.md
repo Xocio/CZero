@@ -11,7 +11,7 @@
   <a href="https://czeropage.top/en/"><img src="https://img.shields.io/badge/docs-website-blue" alt="docs"></a>
   <img src="https://img.shields.io/badge/root-Magisk%20%7C%20KernelSU%20%7C%20APatch-red" alt="root">
   <img src="https://img.shields.io/badge/no%20root-Shizuku-2E7D32" alt="shizuku">
-  <a href="https://t.me/CZeroRelease"><img src="https://img.shields.io/badge/Telegram-Channel-26A5E4?logo=telegram&logoColor=white" alt="Telegram Channel"></a>
+  <a href="https://t.me/NagiSakuChannel"><img src="https://img.shields.io/badge/Telegram-Channel-26A5E4?logo=telegram&logoColor=white" alt="Telegram Channel"></a>
 </p>
 
 <p align="center"><img src="docs/public/logo-h.svg" width="80" alt="H"></p>
@@ -36,8 +36,8 @@ Both editions share the same app ID and cannot be installed side by side. See [C
 
 ## Community
 
-- **Release channel**: [Release](https://t.me/CZeroRelease) — updates and announcements.
-- **Chat group**: [Organize](https://t.me/+lwNKCHw_NktjODRh) — feedback and discussion.
+- **Release channel**: [NagiSakuChannel](https://t.me/NagiSakuChannel) — updates and announcements.
+- **Chat group**: [NagiSakuChat](https://t.me/NagiSakuChat) — feedback and discussion.
 
 ## Documentation
 

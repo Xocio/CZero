@@ -77,7 +77,7 @@ Magisk、KernelSU 与 APatch 均可。设备需为 Android 9 及以上的 `arm64
 
 ## 重装或升级模块会丢失设置吗？
 
-不会。刷入时选择**继承**，已有的规则、白名单与调整过的选项均会保留，新版本新增的选项会自动补齐。
+不会。刷入时配置**自动继承**，已有的规则、白名单与调整过的选项均会保留，新版本新增的选项会自动补齐。
 
 ## 卸载后会残留文件吗？
 
@@ -89,6 +89,6 @@ Magisk、KernelSU 与 APatch 均可。设备需为 Android 9 及以上的 `arm64
 
 ## 如何反馈问题？
 
-请通过 [GitHub Issues](https://github.com/Xocio/CZero/issues) 提交，或加入[交流群](https://t.me/+lwNKCHw_NktjODRh)。
+请通过 [GitHub Issues](https://github.com/Xocio/CZero/issues) 提交，或加入[交流群](https://t.me/NagiSakuChat)。
 
 各项功能的详细说明见[功能详解](/guide/features)，逐字段的配置说明见[配置参考](/guide/configuration)。

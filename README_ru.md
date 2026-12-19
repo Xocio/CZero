@@ -11,7 +11,7 @@
   <a href="https://czeropage.top/en/"><img src="https://img.shields.io/badge/docs-website-blue" alt="docs"></a>
   <img src="https://img.shields.io/badge/root-Magisk%20%7C%20KernelSU%20%7C%20APatch-red" alt="root">
   <img src="https://img.shields.io/badge/%D0%B1%D0%B5%D0%B7%20root-Shizuku-2E7D32" alt="shizuku">
-  <a href="https://t.me/CZeroRelease"><img src="https://img.shields.io/badge/Telegram-%D0%9A%D0%B0%D0%BD%D0%B0%D0%BB-26A5E4?logo=telegram&logoColor=white" alt="Telegram Channel"></a>
+  <a href="https://t.me/NagiSakuChannel"><img src="https://img.shields.io/badge/Telegram-%D0%9A%D0%B0%D0%BD%D0%B0%D0%BB-26A5E4?logo=telegram&logoColor=white" alt="Telegram Channel"></a>
 </p>
 
 <p align="center"><img src="docs/public/logo-h.svg" width="80" alt="H"></p>
@@ -36,8 +36,8 @@ CZero — решение для очистки Android: очищает кэш ч
 
 ## Сообщество
 
-- **Канал релизов**: [Release](https://t.me/CZeroRelease) — обновления и объявления.
-- **Чат**: [Organize](https://t.me/+lwNKCHw_NktjODRh) — отзывы и обсуждение.
+- **Канал релизов**: [NagiSakuChannel](https://t.me/NagiSakuChannel) — обновления и объявления.
+- **Чат**: [NagiSakuChat](https://t.me/NagiSakuChat) — отзывы и обсуждение.
 
 ## Документация
 

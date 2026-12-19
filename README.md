@@ -36,8 +36,8 @@ CZero 是一套 Android 清理方案，为常见的高频应用提供缓存清�
 
 ## 社区
 
-- **发布频道**：[Release](https://t.me/NagiSakuChannel) —— 版本更新与公告。
-- **交流群聊**：[Organize](https://t.me/NagiSakuChat) —— 使用反馈与讨论。
+- **发布频道**：[NagiSakuChannel](https://t.me/NagiSakuChannel) —— 版本更新与公告。
+- **交流群聊**：[NagiSakuChat](https://t.me/NagiSakuChat) —— 使用反馈与讨论。
 
 ## 文档
 

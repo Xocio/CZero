@@ -8,17 +8,14 @@ CZero has no resident Java service. Responsibilities are split into three stages
 
 ```
 Install  ──►  Boot  ──►  Runtime
-language / inherit   start scheduler   trigger cleaning per config.json
+inherit config      start scheduler   trigger cleaning per config.json
 ```
 
 The scheduler is the only resident process, and it sleeps almost all of the time, waking only to dispatch a task. The cleaners themselves exit when done and consume no background resources.
 
 ## At install time
 
-Flashing asks you two things via the volume keys:
-
-1. **Choose a language** — Volume Up = English, Volume Down = 中文; defaults to Chinese after roughly 60 seconds without input.
-2. **Inherit the previous config** — when you inherit, your rules, whitelists and app lists carry over as-is, and `config.json` is **merged** with the new defaults: values you changed are kept and newly added options are filled in. Only a corrupt config that cannot be merged falls back to the defaults.
+Flashing requires no input, and the installer runs in English. The previous config is inherited automatically: rules, whitelists and app lists carry over as-is, and `config.json` is **merged** with the new defaults: values you changed are kept and newly added options are filled in. Only a corrupt config that cannot be merged falls back to the defaults.
 
 Once finished, the installer opens the [download page](https://czeropage.top/download-home) so the companion app is one tap away.
 

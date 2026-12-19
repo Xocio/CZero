@@ -68,7 +68,7 @@ See [Choosing an Edition](/en/guide/editions) for the full differences between t
 
 **Root edition**
 
-1. Flash the module zip in Magisk / KernelSU / APatch, following the volume-key prompts for language and config migration.
+1. Flash the module zip in Magisk / KernelSU / APatch. No input is required during flashing, and the previous config is inherited automatically.
 2. Reboot the device. CZeroX ships inside the module and is installed while flashing; if that fails, download the Root edition app from the table above.
 
 **Shizuku edition**

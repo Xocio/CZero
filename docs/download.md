@@ -68,7 +68,7 @@ GitHub 在部分网络环境下无法访问或速度极慢，本站提供**国�
 
 **Root 版**
 
-1. 在 Magisk / KernelSU / APatch 中刷入模块 zip，按音量键提示选择语言与是否继承旧配置。
+1. 在 Magisk / KernelSU / APatch 中刷入模块 zip，刷入过程无需操作，旧配置自动继承。
 2. 重启设备。CZeroX 已内置在模块中，刷入时自动安装；若未能自动安装，可在上表单独下载 Root 版应用。
 
 **Shizuku 版**

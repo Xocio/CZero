@@ -43,8 +43,8 @@ export default defineConfig({
             text: release.version,
             items: [
               { text: '更新日志', link: 'https://github.com/Xocio/CZero/releases' },
-              { text: '发布频道', link: 'https://t.me/CZeroRelease' },
-              { text: '交流群聊', link: 'https://t.me/+lwNKCHw_NktjODRh' },
+              { text: '发布频道', link: 'https://t.me/NagiSakuChannel' },
+              { text: '交流群聊', link: 'https://t.me/NagiSakuChat' },
             ],
           },
         ],
@@ -105,8 +105,8 @@ export default defineConfig({
             text: release.version,
             items: [
               { text: 'Changelog', link: 'https://github.com/Xocio/CZero/releases' },
-              { text: 'Release channel', link: 'https://t.me/CZeroRelease' },
-              { text: 'Group chat', link: 'https://t.me/+lwNKCHw_NktjODRh' },
+              { text: 'Release channel', link: 'https://t.me/NagiSakuChannel' },
+              { text: 'Group chat', link: 'https://t.me/NagiSakuChat' },
             ],
           },
         ],
