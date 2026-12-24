@@ -128,10 +128,10 @@ https://raw.githubusercontent.com/<用户名>/<仓库>/main/rules.json
 
 ### 备用：放到 CZero 仓库
 
-实在不方便自己维护仓库，可以开一个 [issue](https://github.com/Xocio/CZero/issues) 申请把 JSON 放到 CZero 仓库的 `rules/public/` 目录，地址是：
+实在不方便自己维护仓库，可以开一个 [issue](https://github.com/Nagikun0/CZero/issues) 申请把 JSON 放到 CZero 仓库的 `rules/public/` 目录，地址是：
 
 ```
-https://raw.githubusercontent.com/Xocio/CZero/main/rules/public/<文件名>.json
+https://raw.githubusercontent.com/Nagikun0/CZero/main/rules/public/<文件名>.json
 ```
 
 ::: warning 仅代为存放

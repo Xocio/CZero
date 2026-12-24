@@ -23,7 +23,7 @@ export default defineConfig({
   themeConfig: {
     logo: '/logo.png',
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/Xocio/CZero' },
+      { icon: 'github', link: 'https://github.com/Nagikun0/CZero' },
     ],
     search: {
       provider: 'local',
@@ -42,7 +42,7 @@ export default defineConfig({
           {
             text: release.version,
             items: [
-              { text: '更新日志', link: 'https://github.com/Xocio/CZero/releases' },
+              { text: '更新日志', link: 'https://github.com/Nagikun0/CZero/releases' },
               { text: '发布频道', link: 'https://t.me/NagiSakuChannel' },
               { text: '交流群聊', link: 'https://t.me/NagiSakuChat' },
             ],
@@ -78,8 +78,8 @@ export default defineConfig({
           ],
         },
         footer: {
-          message: '基于 <a href="https://github.com/Xocio/CZero/blob/main/LICENSE" target="_blank" rel="noopener">GPL-3.0</a> 许可发布',
-          copyright: 'Copyright © 2026 Xocio',
+          message: '基于 <a href="https://github.com/Nagikun0/CZero/blob/main/LICENSE" target="_blank" rel="noopener">GPL-3.0</a> 许可发布',
+          copyright: 'Copyright © 2026 Nagikun0',
         },
         docFooter: { prev: '上一页', next: '下一页' },
         outline: { label: '本页目录' },
@@ -104,7 +104,7 @@ export default defineConfig({
           {
             text: release.version,
             items: [
-              { text: 'Changelog', link: 'https://github.com/Xocio/CZero/releases' },
+              { text: 'Changelog', link: 'https://github.com/Nagikun0/CZero/releases' },
               { text: 'Release channel', link: 'https://t.me/NagiSakuChannel' },
               { text: 'Group chat', link: 'https://t.me/NagiSakuChat' },
             ],
@@ -140,8 +140,8 @@ export default defineConfig({
           ],
         },
         footer: {
-          message: 'Released under the <a href="https://github.com/Xocio/CZero/blob/main/LICENSE" target="_blank" rel="noopener">GPL-3.0</a> License',
-          copyright: 'Copyright © 2026 Xocio',
+          message: 'Released under the <a href="https://github.com/Nagikun0/CZero/blob/main/LICENSE" target="_blank" rel="noopener">GPL-3.0</a> License',
+          copyright: 'Copyright © 2026 Nagikun0',
         },
       },
     },

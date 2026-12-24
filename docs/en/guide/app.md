@@ -4,7 +4,7 @@
 
 ## Download
 
-Grab the latest APK from the [download page](/en/download) or [Releases](https://github.com/Xocio/CZero/releases). Keeping the module and the app on the same version is recommended.
+Grab the latest APK from the [download page](/en/download) or [Releases](https://github.com/Nagikun0/CZero/releases). Keeping the module and the app on the same version is recommended.
 
 ::: info Shizuku edition
 This page describes the Root edition. The Shizuku edition has no Storage tab and no fine-grained suppression, and adds a status page for the Shizuku service, authorization and the cleaning daemon; see [Choosing an Edition](/en/guide/editions).

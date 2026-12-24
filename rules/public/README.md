@@ -9,7 +9,7 @@
 ## 怎么投稿
 
 1. 按格式写好 JSON，**先在自己设备上实测一轮**，确认清理量和应用行为都正常
-2. 开一个 [issue](https://github.com/Xocio/CZero/issues)，标题注明是规则源投稿，正文附上完整 JSON（或指向你自己仓库的链接）
+2. 开一个 [issue](https://github.com/Nagikun0/CZero/issues)，标题注明是规则源投稿，正文附上完整 JSON（或指向你自己仓库的链接）
 3. 维护者审核，通过后上传到这里
 
 想修改已收录的规则源，同样开 issue 说明改动。
@@ -23,7 +23,7 @@
 ## 收录后的订阅地址
 
 ```
-https://raw.githubusercontent.com/Xocio/CZero/main/rules/public/<文件名>.json
+https://raw.githubusercontent.com/Nagikun0/CZero/main/rules/public/<文件名>.json
 ```
 
 ## 最低要求

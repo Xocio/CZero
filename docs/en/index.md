@@ -18,7 +18,7 @@ hero:
       link: /en/guide/getting-started
     - theme: alt
       text: GitHub
-      link: https://github.com/Xocio/CZero
+      link: https://github.com/Nagikun0/CZero
 
 features:
   - title: Cache Cleaning

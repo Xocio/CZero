@@ -3,7 +3,7 @@
 <script setup>
 import rel from '../.vitepress/release.json'
 const MIRROR = 'https://dl.czeropage.top/'
-const GH = 'https://github.com/Xocio/CZero/releases'
+const GH = 'https://github.com/Nagikun0/CZero/releases'
 const files = [
   { label: 'CZero module', fit: 'Root edition', a: rel.module },
   { label: 'CZeroX app', fit: 'Root edition', a: rel.app },

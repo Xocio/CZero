@@ -4,7 +4,7 @@
 
 ## 下载
 
-在[下载页](/download)或 [Releases](https://github.com/Xocio/CZero/releases) 获取最新版 APK。模块与应用建议保持同版本。
+在[下载页](/download)或 [Releases](https://github.com/Nagikun0/CZero/releases) 获取最新版 APK。模块与应用建议保持同版本。
 
 ::: info Shizuku 版
 本页以 Root 版为准。Shizuku 版没有「存储」标签页与精细化压制，另有一个状态页用于查看 Shizuku 服务、授权与清理守护进程；详见[版本选择](/guide/editions)。

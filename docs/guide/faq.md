@@ -89,6 +89,6 @@ Magisk、KernelSU 与 APatch 均可。设备需为 Android 9 及以上的 `arm64
 
 ## 如何反馈问题？
 
-请通过 [GitHub Issues](https://github.com/Xocio/CZero/issues) 提交，或加入[交流群](https://t.me/NagiSakuChat)。
+请通过 [GitHub Issues](https://github.com/Nagikun0/CZero/issues) 提交，或加入[交流群](https://t.me/NagiSakuChat)。
 
 各项功能的详细说明见[功能详解](/guide/features)，逐字段的配置说明见[配置参考](/guide/configuration)。

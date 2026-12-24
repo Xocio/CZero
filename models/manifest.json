@@ -9,8 +9,8 @@
           "size": 13250048,
           "sha256": "250d2f1988f1cef7422684129a4a6c91bf621d264edf4f3cc8235c3c05837802",
           "urls": [
-            "https://raw.githubusercontent.com/Xocio/CZero/main/models/embed.tflite",
-            "https://github.com/Xocio/CZero/raw/main/models/embed.tflite"
+            "https://raw.githubusercontent.com/Nagikun0/CZero/main/models/embed.tflite",
+            "https://github.com/Nagikun0/CZero/raw/main/models/embed.tflite"
           ]
         }
       ]
@@ -23,8 +23,8 @@
           "size": 6449632,
           "sha256": "34fe245d9b6ae14f48cc1b0e276b93d18b905083dafe24f502e862dd8b81f0fa",
           "urls": [
-            "https://raw.githubusercontent.com/Xocio/CZero/main/models/nima_tech.tflite",
-            "https://github.com/Xocio/CZero/raw/main/models/nima_tech.tflite"
+            "https://raw.githubusercontent.com/Nagikun0/CZero/main/models/nima_tech.tflite",
+            "https://github.com/Nagikun0/CZero/raw/main/models/nima_tech.tflite"
           ]
         },
         {
@@ -32,8 +32,8 @@
           "size": 6448632,
           "sha256": "a5051a0fcced735682735e3e0fd58ee54c83ed664282a003f52235b3dbcb9320",
           "urls": [
-            "https://raw.githubusercontent.com/Xocio/CZero/main/models/nima_aes.tflite",
-            "https://github.com/Xocio/CZero/raw/main/models/nima_aes.tflite"
+            "https://raw.githubusercontent.com/Nagikun0/CZero/main/models/nima_aes.tflite",
+            "https://github.com/Nagikun0/CZero/raw/main/models/nima_aes.tflite"
           ]
         }
       ]
@@ -46,8 +46,8 @@
           "size": 88404288,
           "sha256": "9322a45efdcd667b6065b071cafdd23c824c6385fe456ffa2be6af1c637fa2ff",
           "urls": [
-            "https://raw.githubusercontent.com/Xocio/CZero/main/models/clip_vision.tflite",
-            "https://github.com/Xocio/CZero/raw/main/models/clip_vision.tflite"
+            "https://raw.githubusercontent.com/Nagikun0/CZero/main/models/clip_vision.tflite",
+            "https://github.com/Nagikun0/CZero/raw/main/models/clip_vision.tflite"
           ]
         },
         {
@@ -55,8 +55,8 @@
           "size": 174723,
           "sha256": "904ac313746ef85b767b3d88eb56ae821d07db070342918279d6b9d4535d2375",
           "urls": [
-            "https://raw.githubusercontent.com/Xocio/CZero/main/models/clip_labels.bin",
-            "https://github.com/Xocio/CZero/raw/main/models/clip_labels.bin"
+            "https://raw.githubusercontent.com/Nagikun0/CZero/main/models/clip_labels.bin",
+            "https://github.com/Nagikun0/CZero/raw/main/models/clip_labels.bin"
           ]
         }
       ]
@@ -69,8 +69,8 @@
           "size": 104235824,
           "sha256": "8733c1c8bcc2ccaf9e0a77384fca806ada3126fd1b08946168300fdddddd15ce",
           "urls": [
-            "https://raw.githubusercontent.com/Xocio/CZero/main/models/clip_text.tflite",
-            "https://github.com/Xocio/CZero/raw/main/models/clip_text.tflite"
+            "https://raw.githubusercontent.com/Nagikun0/CZero/main/models/clip_text.tflite",
+            "https://github.com/Nagikun0/CZero/raw/main/models/clip_text.tflite"
           ]
         },
         {
@@ -78,8 +78,8 @@
           "size": 109540,
           "sha256": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c",
           "urls": [
-            "https://raw.githubusercontent.com/Xocio/CZero/main/models/clip_vocab.txt",
-            "https://github.com/Xocio/CZero/raw/main/models/clip_vocab.txt"
+            "https://raw.githubusercontent.com/Nagikun0/CZero/main/models/clip_vocab.txt",
+            "https://github.com/Nagikun0/CZero/raw/main/models/clip_vocab.txt"
           ]
         }
       ]

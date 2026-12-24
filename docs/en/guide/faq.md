@@ -89,6 +89,6 @@ Enable logging in CZeroX and logs are stored in the module's `log` folder, keepi
 
 ## How do I report an issue?
 
-Please open one on [GitHub Issues](https://github.com/Xocio/CZero/issues), or join the [group chat](https://t.me/NagiSakuChat).
+Please open one on [GitHub Issues](https://github.com/Nagikun0/CZero/issues), or join the [group chat](https://t.me/NagiSakuChat).
 
 For detailed descriptions of each feature see [Features](/en/guide/features); for field-by-field configuration see [Configuration](/en/guide/configuration).

@@ -130,10 +130,10 @@ Self-hosting keeps you in full control: what changes and when is up to you. Keep
 
 ### Fallback: the CZero repo
 
-If maintaining a repo really isn't practical for you, open an [issue](https://github.com/Xocio/CZero/issues) asking to place your JSON under `rules/public/` in the CZero repo:
+If maintaining a repo really isn't practical for you, open an [issue](https://github.com/Nagikun0/CZero/issues) asking to place your JSON under `rules/public/` in the CZero repo:
 
 ```
-https://raw.githubusercontent.com/Xocio/CZero/main/rules/public/<filename>.json
+https://raw.githubusercontent.com/Nagikun0/CZero/main/rules/public/<filename>.json
 ```
 
 ::: warning Storage only
